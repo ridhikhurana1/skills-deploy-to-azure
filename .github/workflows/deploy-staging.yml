@@ -11,4 +11,4 @@ jobs:
     if: contains(github.event.pull_request.labels.*.name, 'stage')
     steps:
      - name: test stpe
-       run: ls
+       run: ls -la
